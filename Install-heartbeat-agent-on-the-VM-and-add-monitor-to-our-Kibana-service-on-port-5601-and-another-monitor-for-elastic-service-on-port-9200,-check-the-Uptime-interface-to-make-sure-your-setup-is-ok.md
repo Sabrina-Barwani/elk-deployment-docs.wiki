@@ -29,6 +29,7 @@ ssl.verification_mode: none`
 
 •	Watch logs for a minute:
 `sudo journalctl -u heartbeat-elastic -f`
+
 Note :should see entries like publish → Elasticsearch-9200 and Kibana-5601.
 
 •	Extend the Safee role so test can read Heartbeat data:
