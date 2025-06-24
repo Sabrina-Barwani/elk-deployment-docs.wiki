@@ -1,6 +1,7 @@
 Note: I choose to create the role and the user using terminal.
 
 Step1: create role “Safee”:
+
 curl -k -u elastic:'Sabrinawork123$' \
   -X PUT "https://127.0.0.1:5601/api/security/role/Safee" \
   -H "kbn-xsrf: true" \
