@@ -1048,7 +1048,7 @@ style='font-size:14.0pt;line-height:115%;color:black;mso-themecolor:text1'><o:p>
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:115%;color:black;
 mso-themecolor:text1'><o:p>&nbsp;</o:p></span></p>
 
-<h2>Step 3: Use Port Forwarding :<o:p></o:p></h2>
+<h2>Step 2: Use Port Forwarding :<o:p></o:p></h2>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
